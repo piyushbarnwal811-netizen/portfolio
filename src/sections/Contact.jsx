@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { FiGithub, FiInstagram, FiLinkedin, FiMail } from "react-icons/fi";
 import SectionTitle from "../components/SectionTitle";
@@ -36,7 +36,7 @@ const Contact = () => {
           <ul className="space-y-3 text-sm">
             <li className="flex items-center gap-2"><FiMail /> Email: piyushbarnwal.dev@gmail.com</li>
             <li className="flex items-center gap-2"><FiLinkedin /> LinkedIn: linkedin.com/in/piyush-kumar-barnwal</li>
-            <li className="flex items-center gap-2"><FiGithub /> GitHub: github.com/piyushbarnwal</li>
+            <li className="flex items-center gap-2"><FiGithub /> GitHub: github.com/piyushbarnwal811-netizen</li>
             <li className="flex items-center gap-2"><FiInstagram /> Instagram: instagram.com/piyushbarnwal</li>
           </ul>
         </div>
@@ -69,3 +69,4 @@ const Contact = () => {
 };
 
 export default Contact;
+
