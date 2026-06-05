@@ -1,3 +1,4 @@
+import React from "react";
 import { useEffect, useState } from "react";
 import Achievements from "./sections/Achievements";
 import About from "./sections/About";

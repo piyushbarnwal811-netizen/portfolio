@@ -20,7 +20,7 @@ const Loader = () => {
   return (
     <div className="fixed inset-0 z-[100] grid place-content-center bg-surface">
       <div className="glass rounded-2xl p-8 text-center">
-        <h1 className="font-display text-2xl text-cyan-300"Unloading Portfolio</h1>
+        <h1 className="font-display text-2xl text-cyan-300">Loading Portfolio</h1>
         <p className="mt-4 text-xl font-semibold">{count}%</p>
         <div className="mt-4 h-2 w-56 overflow-hidden rounded-full bg-slate-700">
           <div

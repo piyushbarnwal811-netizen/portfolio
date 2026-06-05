@@ -34,7 +34,7 @@ const Contact = () => {
         <div className="glass rounded-2xl p-6">
           <p className="mb-4 text-slate-300">Open to internships and software engineering roles.</p>
           <ul className="space-y-3 text-sm">
-            <li className="flex items-center gap-2"><FiMail /> Email: piyushbarnwal.dev@gmail.com</li>
+            <li className="flex items-center gap-2"><FiMail /> Email: piyushbarnwal811@gmail.com</li>
             <li className="flex items-center gap-2">
               <FiLinkedin /> LinkedIn:
               <a

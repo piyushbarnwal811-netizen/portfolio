@@ -31,8 +31,8 @@ export const projects = [
     title: "Personal Portfolio Website",
     description: "A premium personal brand website with smooth animations and reusable UI components.",
     tech: "React, Tailwind CSS, Framer Motion",
-    github: "https://github.com/piyushbarnwal811-netizen",
-    live: "https://example.com"
+    github: "https://github.com/piyushbarnwal811-netizen/portfolio",
+    live: "portfolio-git-main-piyush-kumar-barnwal-s-projects.vercel.app"
   },
   {
     title: "Student Management System",
@@ -59,7 +59,7 @@ export const projects = [
     title: "To-Do List Application",
     description: "Task planning app with filtering, local storage persistence, and productivity-focused UX.",
     tech: "React, Tailwind CSS",
-    github: "https://github.com/piyushbarnwal811-netizen",
+    github: "https://github.com/piyushbarnwal811-netizen/TO-Do-list",
     live: "https://example.com"
   },
   {
