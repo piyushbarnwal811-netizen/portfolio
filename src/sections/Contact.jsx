@@ -35,9 +35,39 @@ const Contact = () => {
           <p className="mb-4 text-slate-300">Open to internships and software engineering roles.</p>
           <ul className="space-y-3 text-sm">
             <li className="flex items-center gap-2"><FiMail /> Email: piyushbarnwal.dev@gmail.com</li>
-            <li className="flex items-center gap-2"><FiLinkedin /> LinkedIn: linkedin.com/in/piyush-kumar-barnwal</li>
-            <li className="flex items-center gap-2"><FiGithub /> GitHub: github.com/piyushbarnwal811-netizen</li>
-            <li className="flex items-center gap-2"><FiInstagram /> Instagram: instagram.com/piyushbarnwal</li>
+            <li className="flex items-center gap-2">
+              <FiLinkedin /> LinkedIn:
+              <a
+                href="https://www.linkedin.com/in/piyush-kumar-barnwal-b12678314"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cyan-300 hover:underline"
+              >
+                linkedin.com/in/piyush-kumar-barnwal-b12678314
+              </a>
+            </li>
+            <li className="flex items-center gap-2">
+              <FiGithub /> GitHub:
+              <a
+                href="https://github.com/piyushbarnwal811-netizen"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cyan-300 hover:underline"
+              >
+                github.com/piyushbarnwal811-netizen
+              </a>
+            </li>
+            <li className="flex items-center gap-2">
+              <FiInstagram /> Instagram:
+              <a
+                href="https://instagram.com/piyushbarnwal68"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cyan-300 hover:underline"
+              >
+                instagram.com/piyushbarnwal68
+              </a>
+            </li>
           </ul>
         </div>
 
