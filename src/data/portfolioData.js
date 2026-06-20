@@ -79,10 +79,14 @@ export const projects = [
 ];
 
 export const achievements = [
+  "Campus Ambassador at IIT Roorkee",
+  "Campus Ambassador at Internshala",
+  "Campus Ambassador at Abuze",
+  "Participated in SIH 2025",
+  "Finalist in the Agentic AI Hackathon",
   "Regular coding practice and consistency mindset",
   "Actively solving DSA problems and improving logic building",
   "Learning modern web development tools and frameworks",
   "Building real-world projects with practical applications",
   "Active GitHub learner and continuous self-improvement"
 ];
-
